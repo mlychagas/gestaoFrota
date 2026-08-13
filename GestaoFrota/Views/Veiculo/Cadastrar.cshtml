@@ -1,0 +1,28 @@
+﻿@model GestaoFrota.Models.Veiculo
+ 
+@{
+    ViewData["Title"] = "Cadastrar veículo";
+}
+ 
+<div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5">
+        <div class="card shadow-sm border-0 border-top border-4 border-primary mt-4">
+            <div class="card-body p-4">
+                <h2 class="h4 mb-1">Cadastrar veículo</h2>
+                <p class="text-muted mb-4">Informe a placa e o modelo para registrar um novo veículo na frota.</p>
+ 
+                <form asp-action="Cadastrar" method="post">
+                    <div class="form-floating mb-3">
+                        <input asp-for="Placa" class="form-control" placeholder="ABC-1234"/>
+                        <label asp-for="Placa">Placa</label>
+                    </div>
+                    <div class="form-floating mb-4">
+                        <input asp-for="Modelo" class="form-control" placeholder="Ex: Fiat Strada"/>
+                        <label asp-for="Modelo">Modelo</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Salvar veículo</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

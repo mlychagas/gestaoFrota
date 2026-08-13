@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GestaoFrota", "GestaoFrota\GestaoFrota.csproj", "{309111AA-C1A2-4C4D-8702-525A298204C6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{309111AA-C1A2-4C4D-8702-525A298204C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{309111AA-C1A2-4C4D-8702-525A298204C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{309111AA-C1A2-4C4D-8702-525A298204C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{309111AA-C1A2-4C4D-8702-525A298204C6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
